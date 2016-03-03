@@ -26,7 +26,7 @@ on database box - install
 `sudo yum -y install My*.rpm`
 
 start the service
-`sudo start mysql start`
+`sudo service mysql start`
 
 check the process
 

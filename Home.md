@@ -78,4 +78,5 @@ drop table test_table;
 
 # erase the installation and start over
 ```
-rpm -e $(rpm -qa 'MySQL*')
+sudo rpm -e $(rpm -qa 'MySQL*')
+```

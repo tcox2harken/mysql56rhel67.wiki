@@ -47,17 +47,13 @@ start the service without any passwords enabled and reset all root passwords
 
 ```
 sudo su - mysql
-mysqld_safe --skip-grant-tables
+mysqld_safe --skip-grant-tables &
 mysql
 UPDATE mysql.user SET Password=PASSWORD('') WHERE User='root';
 FLUSH PRIVILEGES;
 quit;
-```
-
-stop the manually started service
-```
-sudo cat /var/lib/mysql/*.pid
-sudo kill <pid>
+#stop the service
+kill %1
 ```
 
 # configure the mysql service for autostart and start it
@@ -76,7 +72,7 @@ select * from test_table;
 drop table test_table;
 ```
 
-# erase the installation and start over
+# here's how to erase the installation and start over
 ```
 sudo service mysql stop
 sudo rpm -e $(rpm -qa 'MySQL*')

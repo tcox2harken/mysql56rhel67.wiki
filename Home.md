@@ -65,3 +65,13 @@ sudo kill <pid>
 sudo chkconfig mysql on
 sudo service mysql start
 ```
+
+# test the server
+```
+mysql -uroot
+use test;
+create table test_table (id INT, name VARCHAR(30));
+insert into test_table values (1, 'bob');
+select * from test_table;
+drop table test_table;
+```

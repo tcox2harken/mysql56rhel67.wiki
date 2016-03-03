@@ -37,7 +37,7 @@ mysql    18119 18018  0 Mar02 ?        00:00:18 /usr/sbin/mysqld --basedir=/usr 
 ```
 
 stop the service 
-`sudo start mysql stop`
+`sudo service mysql stop`
 
 # fix passwords
 

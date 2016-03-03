@@ -75,3 +75,7 @@ insert into test_table values (1, 'bob');
 select * from test_table;
 drop table test_table;
 ```
+
+# erase the installation and start over
+```
+rpm -e $(rpm -qa 'MySQL*')

@@ -78,6 +78,7 @@ drop table test_table;
 
 # erase the installation and start over
 ```
+sudo service mysql stop
 sudo rpm -e $(rpm -qa 'MySQL*')
 sudo rm -rf /var/lib/mysql
 ```

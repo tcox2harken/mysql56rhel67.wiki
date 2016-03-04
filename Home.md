@@ -67,6 +67,7 @@ sudo service mysql start
 # test the server
 ```
 mysql -uroot
+SET PASSWORD = PASSWORD('');
 use test;
 create table test_table (id INT, name VARCHAR(30));
 insert into test_table values (1, 'bob');

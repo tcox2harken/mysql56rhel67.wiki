@@ -54,9 +54,11 @@ FLUSH PRIVILEGES;
 quit;
 #stop the service
 kill %1
+exit #stop being user 'mysql'
 ```
 
 # configure the mysql service for autostart and start it
+back in your own user bash session:
 ```
 sudo chkconfig mysql on
 sudo service mysql start
